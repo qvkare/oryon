@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oryon"
+version = "0.1.0"
+description = "Oryon – Universal Single-File Builder CLI"
+requires-python = ">=3.10"
+authors = [{ name = "Oryon Project" }]
+readme = "README.md"
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+oryon = "main:main"

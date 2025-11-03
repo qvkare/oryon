@@ -1,0 +1,32 @@
+# Example Oryon config (minimal YAML subset)
+
+# Build hints
+target: win-x64
+platform: browser
+arch: x64
+timeout: 1800
+threads: 4
+
+# Entrypoint for Python/JS projects
+entry: src/main.py
+
+# Containerized build
+containerize: false
+container_engine: docker
+container_image: myorg/oryon-build:latest
+container_network: none
+
+# Manifest output
+manifest_out: build/manifest.json
+
+# Java/.NET specific knobs
+java_maven_skip_tests: true
+java_gradle_task: shadowJar
+dotnet_trim: false
+dotnet_self_contained: false
+
+# Excludes (extra, on top of .gitignore/.oryonignore/.bundleignore/.secignore)
+exclude:
+  - "*.log"
+  - "*.tmp"
+  - "node_modules/"
